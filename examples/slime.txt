@@ -1,0 +1,42 @@
+# A 16x12 two-frame idle-bounce slime (sweetie16 greens).
+# Rows are the LEFT half only; mirror-x doubles the width.
+scale: 12
+outline: #1a1c2c
+mirror-x: even
+fps: 4
+
+palette:
+  . = transparent
+  L = #a7f070
+  G = #38b764
+  D = #257953
+  W = #f4f4f4
+  K = #1a1c2c
+
+frame: idle_0
+........
+.....LLG
+....LLGG
+...LGGGG
+..LGGGGG
+..GGWKGG
+.GGGWKGG
+.GGGGGGG
+.GGGGGGG
+.GDDDDDD
+..DDDDDD
+........
+---
+frame: idle_1
+........
+........
+.....LLG
+....LLGG
+...LGGGG
+..LGWKGG
+.GGGWKGG
+.GGGGGGG
+GGGGGGGG
+GDDDDDDD
+.DDDDDDD
+........

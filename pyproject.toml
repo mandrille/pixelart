@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pixelart"
+version = "1.0.0"
+description = "Deterministic pixel art renderer: text sprite specs -> PNG / spritesheet / GIF"
+requires-python = ">=3.9"
+dependencies = ["Pillow>=9.0"]
+
+[project.scripts]
+pixelart = "pixelart:main"
+
+[tool.setuptools]
+py-modules = ["pixelart"]
